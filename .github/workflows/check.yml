@@ -30,6 +30,7 @@ jobs:
         with:
           ref: ${{ steps.sha.outputs.sha }}
           path: 'repo'
+          persist-credentials: false
       - name: Checkout Workflow
         id: checkout-workflow
         uses: actions/checkout@v7
@@ -37,6 +38,7 @@ jobs:
           repository: 'NotEnoughUpdates/NEU-REPO-Workflow'
           ref: 'dist'
           path: 'dist'
+          persist-credentials: false
       - name: Setup Java
         uses: actions/setup-java@v6
         with:
