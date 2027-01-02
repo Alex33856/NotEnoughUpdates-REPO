@@ -3076,10 +3076,6 @@
     "id": "PRISTINE;4"
   },
   {
-    "stock": "ENCHANTMENT_SMELTING_TOUCH_1",
-    "id": "SMELTING_TOUCH;1"
-  },
-  {
     "stock": "ENCHANTMENT_PISCARY_1",
     "id": "PISCARY;1"
   },
@@ -4330,5 +4326,13 @@
   {
     "id": "LOOTING_NEW;7",
     "stock": "ENCHANTMENT_LOOTING_NEW_7"
+  },
+  {
+    "id": "ATTRIBUTE_SHARD_FRAGMENT_EXTRACT;1",
+    "stock": "SHARD_PACKMASTER"
+  },
+  {
+    "id": "BUTCHER;6",
+    "stock": "ENCHANTMENT_BUTCHER_6"
   }
 ]
